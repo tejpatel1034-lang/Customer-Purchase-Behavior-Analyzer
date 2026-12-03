@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Customer Purchase Behavior Analyzer banner">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050816"/>
+    <stop offset="0.45" stop-color="#0F1E52"/>
+    <stop offset="0.75" stop-color="#1D4ED8"/>
+    <stop offset="1" stop-color="#7C3AED"/>
+    <animate attributeName="x2" values="1;0.8;1" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#00D4FF"/><stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="clip"><rect width="1200" height="260" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <circle cx="1020" cy="40" r="170" fill="#7C3AED" opacity="0.25">
+    <animate attributeName="cx" values="1020;960;1020" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="140" cy="230" r="150" fill="#00D4FF" opacity="0.14">
+    <animate attributeName="cx" values="140;220;140" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <polyline points="0,215 120,190 240,200 360,160 480,175 600,130 720,150 840,105 960,125 1080,85 1200,100"
+    fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"
+    stroke-dasharray="1400" stroke-dashoffset="1400">
+    <animate attributeName="stroke-dashoffset" values="1400;0;0;1400" keyTimes="0;0.45;0.85;1" dur="8s" repeatCount="indefinite"/>
+  </polyline>
+  <circle cx="683" cy="58" r="3" fill="#60A5FA" opacity="0.5">
+  <animate attributeName="cy" values="58;44;58" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="212" cy="113" r="1.5" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="113;103;113" dur="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="196" cy="131" r="3" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="131;121;131" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="1148" cy="128" r="1.5" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="128;114;128" dur="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="146" cy="167" r="3" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="167;157;167" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="1160" cy="239" r="2" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="239;253;239" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="1127" cy="50" r="2.5" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="50;40;50" dur="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="404" cy="115" r="1.5" fill="#60A5FA" opacity="0.5">
+  <animate attributeName="cy" values="115;101;115" dur="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="142" cy="178" r="2" fill="#A78BFA" opacity="0.5">
+  <animate attributeName="cy" values="178;192;178" dur="7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="7s" repeatCount="indefinite"/>
+</circle>
+<circle cx="973" cy="169" r="3" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="169;179;169" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="388" cy="198" r="2" fill="#60A5FA" opacity="0.5">
+  <animate attributeName="cy" values="198;208;198" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="1033" cy="107" r="3" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="107;93;107" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="1068" cy="127" r="2" fill="#A78BFA" opacity="0.5">
+  <animate attributeName="cy" values="127;117;127" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="883" cy="30" r="1.5" fill="#A78BFA" opacity="0.5">
+  <animate attributeName="cy" values="30;40;30" dur="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="737" cy="172" r="3" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="172;186;172" dur="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="211" cy="89" r="3" fill="#60A5FA" opacity="0.5">
+  <animate attributeName="cy" values="89;75;89" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="654" cy="185" r="3" fill="#60A5FA" opacity="0.5">
+  <animate attributeName="cy" values="185;199;185" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="730" cy="25" r="3" fill="#60A5FA" opacity="0.5">
+  <animate attributeName="cy" values="25;15;25" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="259" cy="146" r="1.5" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="146;156;146" dur="5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="5s" repeatCount="indefinite"/>
+</circle>
+<circle cx="527" cy="121" r="3" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="121;107;121" dur="7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="7s" repeatCount="indefinite"/>
+</circle>
+<circle cx="939" cy="122" r="2.5" fill="#60A5FA" opacity="0.5">
+  <animate attributeName="cy" values="122;136;122" dur="5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="5s" repeatCount="indefinite"/>
+</circle>
+<circle cx="590" cy="200" r="3" fill="#00D4FF" opacity="0.5">
+  <animate attributeName="cy" values="200;214;200" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="329" cy="41" r="2" fill="#60A5FA" opacity="0.5">
+  <animate attributeName="cy" values="41;31;41" dur="5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="5s" repeatCount="indefinite"/>
+</circle>
+<circle cx="497" cy="23" r="3" fill="#A78BFA" opacity="0.5">
+  <animate attributeName="cy" values="23;13;23" dur="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="597" cy="21" r="2" fill="#60A5FA" opacity="0.5">
+  <animate attributeName="cy" values="21;31;21" dur="7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="7s" repeatCount="indefinite"/>
+</circle>
+<circle cx="1179" cy="101" r="2" fill="#A78BFA" opacity="0.5">
+  <animate attributeName="cy" values="101;87;101" dur="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.15;0.8;0.15" dur="8s" repeatCount="indefinite"/>
+</circle>
+
+  <rect x="-300" y="0" width="300" height="260" fill="url(#shine)">
+    <animate attributeName="x" values="-300;1200" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+    <text x="600" y="115" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF" letter-spacing="1.5" textLength="1040" lengthAdjust="spacingAndGlyphs">CUSTOMER PURCHASE BEHAVIOR ANALYZER</text>
+    <rect x="450" y="138" width="300" height="3" rx="1.5" fill="url(#line)">
+      <animate attributeName="width" values="0;300;300" keyTimes="0;0.3;1" dur="3s" fill="freeze"/>
+    </rect>
+    <text x="600" y="182" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" fill="#C7D2FE" letter-spacing="1.2">End-to-End Data Preprocessing &amp; Feature Engineering</text>
+  </g>
+</g>
+</svg>

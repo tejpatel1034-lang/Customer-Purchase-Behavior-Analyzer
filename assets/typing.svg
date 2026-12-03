@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="56" viewBox="0 0 760 56" role="img" aria-label="Transforming Raw Data into Insights | Customer Purchase Analytics | Data Cleaning &amp; Preprocessing | Feature Engineering | Statistical Analysis">
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.0000;0.1853" dur="17.0s" repeatCount="indefinite"/>
+  <clipPath id="c0"><rect x="149.0" y="0" width="0" height="56"><animate attributeName="width" values="0;0;462.0;462.0;0" keyTimes="0;0.0000;0.0941;0.1853;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="149.0" y="35.3" font-family="'Courier New', Consolas, monospace" font-size="22" font-weight="700" fill="#00D4FF" clip-path="url(#c0)" xml:space="preserve">Transforming Raw Data into Insights</text>
+  <rect y="12.6" width="2.5" height="29.7" fill="#00D4FF"><animate attributeName="x" values="149.0;149.0;611.0;611.0" keyTimes="0;0.0000;0.0941;1" dur="17.0s" repeatCount="indefinite"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.2000;0.3853" dur="17.0s" repeatCount="indefinite"/>
+  <clipPath id="c1"><rect x="201.8" y="0" width="0" height="56"><animate attributeName="width" values="0;0;356.4;356.4;0" keyTimes="0;0.2000;0.2941;0.3853;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="201.8" y="35.3" font-family="'Courier New', Consolas, monospace" font-size="22" font-weight="700" fill="#00D4FF" clip-path="url(#c1)" xml:space="preserve">Customer Purchase Analytics</text>
+  <rect y="12.6" width="2.5" height="29.7" fill="#00D4FF"><animate attributeName="x" values="201.8;201.8;558.2;558.2" keyTimes="0;0.2000;0.2941;1" dur="17.0s" repeatCount="indefinite"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.4000;0.5853" dur="17.0s" repeatCount="indefinite"/>
+  <clipPath id="c2"><rect x="188.6" y="0" width="0" height="56"><animate attributeName="width" values="0;0;382.8;382.8;0" keyTimes="0;0.4000;0.4941;0.5853;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="188.6" y="35.3" font-family="'Courier New', Consolas, monospace" font-size="22" font-weight="700" fill="#00D4FF" clip-path="url(#c2)" xml:space="preserve">Data Cleaning &amp; Preprocessing</text>
+  <rect y="12.6" width="2.5" height="29.7" fill="#00D4FF"><animate attributeName="x" values="188.6;188.6;571.4;571.4" keyTimes="0;0.4000;0.4941;1" dur="17.0s" repeatCount="indefinite"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.6000;0.7853" dur="17.0s" repeatCount="indefinite"/>
+  <clipPath id="c3"><rect x="254.6" y="0" width="0" height="56"><animate attributeName="width" values="0;0;250.8;250.8;0" keyTimes="0;0.6000;0.6941;0.7853;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="254.6" y="35.3" font-family="'Courier New', Consolas, monospace" font-size="22" font-weight="700" fill="#00D4FF" clip-path="url(#c3)" xml:space="preserve">Feature Engineering</text>
+  <rect y="12.6" width="2.5" height="29.7" fill="#00D4FF"><animate attributeName="x" values="254.6;254.6;505.4;505.4" keyTimes="0;0.6000;0.6941;1" dur="17.0s" repeatCount="indefinite"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.8000;0.9853" dur="17.0s" repeatCount="indefinite"/>
+  <clipPath id="c4"><rect x="248.0" y="0" width="0" height="56"><animate attributeName="width" values="0;0;264.0;264.0;0" keyTimes="0;0.8000;0.8941;0.9853;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="248.0" y="35.3" font-family="'Courier New', Consolas, monospace" font-size="22" font-weight="700" fill="#00D4FF" clip-path="url(#c4)" xml:space="preserve">Statistical Analysis</text>
+  <rect y="12.6" width="2.5" height="29.7" fill="#00D4FF"><animate attributeName="x" values="248.0;248.0;512.0;512.0" keyTimes="0;0.8000;0.8941;1" dur="17.0s" repeatCount="indefinite"/></rect>
+</g>
+</svg>

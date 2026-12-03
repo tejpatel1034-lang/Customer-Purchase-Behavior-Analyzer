@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,45:1E3A8A,75:2563EB,100:7C3AED&text=CUSTOMER%20PURCHASE%20BEHAVIOR%20ANALYZER&fontColor=FFFFFF&fontSize=34&fontAlignY=38&animation=fadeIn&desc=End-to-End%20Data%20Preprocessing%20%26%20Feature%20Engineering&descSize=18&descAlignY=60&descColor=A5B4FC" alt="Customer Purchase Behavior Analyzer banner" width="100%"/>
+<img src="assets/banner.svg" alt="Customer Purchase Behavior Analyzer banner" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=720&height=50&lines=Transforming+Raw+Data+into+Insights;Customer+Purchase+Analytics;Data+Cleaning+%26+Preprocessing;Feature+Engineering;Statistical+Analysis" alt="Animated typing text: Transforming Raw Data into Insights, Customer Purchase Analytics, Data Cleaning and Preprocessing, Feature Engineering, Statistical Analysis" />
-</a>
+<img src="assets/typing.svg" alt="Animated typing text: Transforming Raw Data into Insights, Customer Purchase Analytics, Data Cleaning and Preprocessing, Feature Engineering, Statistical Analysis" width="760"/>
 
 <br/>
 
@@ -31,7 +29,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Table of Contents
 
@@ -59,7 +57,7 @@
 - [Skills Demonstrated](#skills-demonstrated)
 - [Author](#author)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Project Overview
 
@@ -94,7 +92,7 @@ Raw data is rarely ready for analysis. Missing values, duplicates, inconsistent 
 
 > **Note:** The workflow *prepares data* for these questions. It does not by itself answer them or prove any business outcome.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Project Objectives
 
@@ -109,7 +107,7 @@ Raw data is rarely ready for analysis. Missing values, duplicates, inconsistent 
 - [x] Generate the final cleaned dataset
 - [x] Generate an automated EDA report *(optional bonus)*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Dataset Information
 
@@ -156,7 +154,7 @@ erDiagram
 
 > Replace the placeholders with the actual values from your notebook output (`df.shape`).
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Technology Stack
 
@@ -185,7 +183,7 @@ erDiagram
 | Environment | Jupyter Notebook |
 | Automated EDA | YData Profiling |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Complete Project Workflow
 
@@ -238,7 +236,7 @@ flowchart LR
 | 07 | Final Dataset Preparation | Final Dataset |
 | 08 | Automated EDA Report *(optional)* | Reporting |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Technical Implementation
 
@@ -579,7 +577,7 @@ profile.to_file("reports/eda_report.html")
 
 > This step is optional. The profiling report can be slow on very large datasets.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Mathematics Behind the Project
 
@@ -647,11 +645,11 @@ $$\text{bin}(x) = k \quad \text{if} \quad Q_{(k-1)/m} < x \le Q_{k/m}, \quad k =
 
 **In this project:** with $m = 3$, customers are split into Low, Medium, and High spending groups of roughly equal size (`pd.qcut`).
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Data Visualization & Analytics
 
-The charts below are **placeholders**. Run the notebook, save each figure to `outputs/visualizations/` using the exact filenames shown, and the previews will render automatically. No chart in this README represents actual results until you add the real images.
+The charts below are **placeholder images** (each is clearly labeled "PLACEHOLDER"). Run the notebook and save each real figure to `outputs/visualizations/` using the exact same filename. It overwrites the placeholder and the preview updates automatically. No chart in this README represents actual results until you add the real images.
 
 ```python
 # Save any notebook figure with a matching filename
@@ -704,7 +702,7 @@ plt.savefig("outputs/visualizations/sales_distribution.png", dpi=200, bbox_inche
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Key Features
 
@@ -714,7 +712,7 @@ plt.savefig("outputs/visualizations/sales_distribution.png", dpi=200, bbox_inche
 | **Advanced Data Transformation**<br/>Date extraction, encoding, binning, log and square root | **Feature Scaling**<br/>StandardScaler and MinMaxScaler with comparison | **Customer Feature Engineering**<br/>Spend, frequency, recency, and category expenditure |
 | **Dataset Integration**<br/>Users, Sales, and Inventory merged into one table | **Automated EDA**<br/>YData Profiling HTML report *(optional)* | |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Project Folder Structure
 
@@ -744,6 +742,13 @@ Customer-Purchase-Behavior-Analyzer/
 │   ├── feature_scaling.py
 │   └── feature_engineering.py
 │
+├── assets/                        (README banner and divider SVGs)
+│   ├── banner.svg
+│   ├── typing.svg
+│   ├── tagline.svg
+│   ├── divider.svg
+│   └── footer.svg
+│
 ├── outputs/
 │   └── visualizations/
 │
@@ -760,12 +765,13 @@ Customer-Purchase-Behavior-Analyzer/
 | `reports/summary_report.md` | Written project summary *(optional)* |
 | `reports/eda_report.html` | Automated YData Profiling report *(optional, generated by Step 08)* |
 | `src/` | Modular Python scripts for each stage *(optional)* |
-| `outputs/visualizations/` | Saved charts used in this README |
+| `assets/` | Local SVG files used by the README header, dividers, and footer |
+| `outputs/visualizations/` | Saved charts used in this README (placeholder images until replaced) |
 | `requirements.txt` | Python dependencies |
 
 > This tree is the intended layout. Confirm each file exists in your repository before publishing, and remove entries that do not apply.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Installation & Execution
 
@@ -824,7 +830,7 @@ jupyter notebook
 
 Open `notebooks/main.ipynb` and choose **Kernel → Restart & Run All**.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Results & Project Summary
 
@@ -852,7 +858,7 @@ Open `notebooks/main.ipynb` and choose **Kernel → Restart & Run All**.
 
 The workflow loads three heterogeneous sources, cleans and standardizes them, treats outliers, transforms and scales features, constructs four customer-level features, and merges everything into a single analysis-ready dataset, with an optional automated EDA report.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Business Applications
 
@@ -868,7 +874,7 @@ The workflow loads three heterogeneous sources, cleans and standardizes them, tr
 | Recency-based customer analysis | Days since last purchase |
 | Marketing strategy development | Combined insights from the segments above |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Skills Demonstrated
 
@@ -879,7 +885,7 @@ The workflow loads three heterogeneous sources, cleans and standardizes them, tr
 | Data Transformation | Feature Engineering | Feature Scaling |
 | SQL | Data Visualization | Analytical Thinking |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Author
 
@@ -891,8 +897,8 @@ The workflow loads three heterogeneous sources, cleans and standardizes them, tr
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=520&lines=Turning+raw+data+into+clean%2C+usable+insight" alt="Closing tagline" />
+<img src="assets/tagline.svg" alt="Closing tagline" width="620"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7C3AED,55:2563EB,100:050816&section=footer" alt="" width="100%"/>
+<img src="assets/footer.svg" alt="" width="100%"/>
 
 </div>

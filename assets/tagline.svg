@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="44" viewBox="0 0 620 44" role="img" aria-label="Turning raw data into clean, usable insight">
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.0000;0.9583" dur="6s" repeatCount="indefinite"/>
+  <clipPath id="c0"><rect x="90.7" y="0" width="0" height="44"><animate attributeName="width" values="0;0;438.6;438.6;0" keyTimes="0;0.0000;0.4000;0.9583;1" dur="6s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="90.7" y="27.6" font-family="'Courier New', Consolas, monospace" font-size="17" font-weight="700" fill="#A78BFA" clip-path="url(#c0)" xml:space="preserve">Turning raw data into clean, usable insight</text>
+  <rect y="10.1" width="2.5" height="23.0" fill="#A78BFA"><animate attributeName="x" values="90.7;90.7;529.3;529.3" keyTimes="0;0.0000;0.4000;1" dur="6s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
